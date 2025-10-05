@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Admin",
+      "email": "admin@dls.local",
+      "password": "$2b$10$XXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+      "role": "admin"
+    },
+    {
+      "id": "u_student",
+      "name": "Nguyen Van A",
+      "email": "student@example.com",
+      "password": "$2b$10$XXXXXXXXXXXXXXXX",
+      "role": "student"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "title": "Toán 11 - Đại số",
+      "category": "Toán học",
+      "teacher": "ThS. Nguyễn A",
+      "level": "11",
+      "lessons": 3,
+      "status": "published"
+    },
+    {
+      "id": "c2",
+      "title": "Ngữ Văn 10 - Văn học",
+      "category": "Ngữ Văn",
+      "teacher": "TS. Trần Minh",
+      "level": "10",
+      "lessons": 4,
+      "status": "published"
+    },
+    {
+      "id": "c3",
+      "title": "English Speaking - Basics",
+      "category": "Tiếng Anh",
+      "teacher": "Lisa Tran",
+      "level": "general",
+      "lessons": 5,
+      "status": "published"
+    }
+  ],
+  "reports": []
+}
